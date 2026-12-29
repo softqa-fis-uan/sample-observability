@@ -43,7 +43,7 @@ services:
       - observability
 
   cadvisor:
-    image: ghcr.io/google/cadvisor:v0.61.1
+    image: ghcr.io/google/cadvisor:v0.62.0
     volumes:
       - /:/rootfs:ro
       - /var/run:/var/run:ro
@@ -95,7 +95,7 @@ services:
           editable: true
         EOF
         /run.sh
-    image: grafana/grafana:13.4.0
+    image: grafana/grafana:13.4.1
     ports:
       - "3200:3000"
     networks:
